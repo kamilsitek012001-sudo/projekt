@@ -1,0 +1,423 @@
+\documentclass[12pt,a4paper]{article}
+
+% --- Pakiety podstawowe ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{indentfirst}
+\usepackage{setspace}
+\onehalfspacing
+
+% --- Pakiety dodatkowe ---
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{enumitem}
+
+% --- Definicja kolorów ---
+\definecolor{darkblue}{RGB}{0,51,102}
+\definecolor{darkgray}{RGB}{64,64,64}
+
+% --- Konfiguracja tytułów sekcji ---
+\titleformat{\section}
+  {\Large\bfseries\color{darkblue}}{{\thesection}.}{0.8em}{}[\titlerule]
+\titleformat{\subsection}
+  {\large\bfseries\color{darkgray}}{\thesubsection.}{0.8em}{}
+\titleformat{\subsubsection}
+  {\normalsize\bfseries\color{darkgray}}{\thesubsubsection.}{0.8em}{}
+
+\titlespacing{\section}{0pt}{18pt}{8pt}
+\titlespacing{\subsection}{0pt}{14pt}{6pt}
+\titlespacing{\subsubsection}{0pt}{10pt}{4pt}
+
+% --- Nagłówki i stopki ---
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\color{darkgray}\textit{Bioaktywność cynku i flawanonów: monografia molekularna}}
+\rhead{\small\color{darkgray}Strona \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{darkblue}\leaders\hrule height \headrulewidth\hfill}}
+
+% --- Hyperref ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    citecolor=darkblue,
+    urlcolor=darkblue,
+    pdftitle={Bioaktywność cynku i flawanonów: monografia molekularna},
+    pdfauthor={},
+    pdfsubject={Biochemia molekularna}
+}
+
+% ============================================================
+\begin{document}
+% ============================================================
+
+% ============================================================
+\section{Wpływ cynku na kluczowe aktywności biologiczne}
+% ============================================================
+
+Molekularna biologia cynku (Zn\(^{2+}\)) w ciągu ostatniej dekady przeszła fundamentalną rewolucję, ewoluując od postrzegania tego pierwiastka jako statycznego kofaktora strukturalnego do uznania go za jeden z najbardziej dynamicznych wewnątrzkomórkowych przekaźników sygnałowych, porównywalny pod względem znaczenia z jonami wapnia. Jak wskazują najnowsze opracowania Chena i in. \cite{chen2024} oraz klasyczne analizy Kambe i in. \cite{kambe2015}, precyzyjna kontrola homeostazy cynku jest procesem krytycznym dla zachowania proteostazy, regulacji metabolizmu energetycznego oraz sterowania procesami proliferacji i programowanej śmierci komórki. Należy podkreślić, że cynk jako kation przejściowy wyróżnia się spośród innych mikroelementów wyjątkową wszechstronnością koordynacyjną: zdolny jest do tworzenia kompleksów zarówno z resztami cysteinowymi i histydynowymi białek, jak i z grupami karboksylowymi kwasów asparaginowego i glutaminowego, co umożliwia jego precyzyjne wbudowywanie w aktywne centra enzymów o zróżnicowanej geometrii -- tetraedrycznej, oktaedrycznej oraz pięciowspółrzędnej \cite{chasapis2020, maret2019}.
+
+System regulacji homeostazy cynku opiera się na skoordynowanej ekspresji 24 transporterów błonowych należących do dwóch antagonistycznych rodzin: ZIP (SLC39A), odpowiedzialnych za napływ jonów do cytozolu, oraz ZnT (SLC30A), które wyprowadzają cynk poza komórkę lub sekwestrują go wewnątrz organelli, takich jak aparat Golgiego czy pęcherzyki wydzielnicze \cite{hara2017, kambe2015}. Cynk uczestniczy w regulacji ponad 10\% ludzkiego proteomu, wpływając na aktywność ponad 300 enzymów i 2000 czynników transkrypcyjnych, co czyni go jednym z najbardziej wszechstronnych modulatorów biologicznych \cite{chen2024, chasapis2020}. Poziom wolnego, niezwiązanego cynku w cytozolu komórkowym utrzymywany jest w zakresie piko- do nanomolarnym -- wartości te, choć na pozór znikome, są fizjologicznie precyzyjnie strzeżone, ponieważ nawet chwilowe przekroczenie progu mikromolarnego inicjuje kaskadę procesów cytotoksycznych prowadzących do apoptozy \cite{maret2019, chen2024}.
+
+% -----------------------------------------------------------
+\subsection{Homeostaza cynku: przyswajanie, transport i magazynowanie}
+% -----------------------------------------------------------
+
+Utrzymanie homeostazy cynku jest procesem o krytycznym znaczeniu dla fizjologii człowieka. Ludzki organizm, zawierający łącznie około 2--3~g tego pierwiastka, nie posiada wyspecjalizowanych narządów służących wyłącznie do jego rezerwowego magazynowania w sposób analogiczny do żelaza odkładanego w wątrobie \cite{hara2017, stiles2024}. Z tego względu niezbędne jest regularne, codzienne dostarczanie cynku z pożywieniem, przy czym zalecane dzienne spożycie różni się istotnie w zależności od grupy wiekowej, płci i stanu fizjologicznego -- od 2~mg dla niemowląt do 11--13~mg dla dorosłych mężczyzn, z podwyższonymi wartościami podczas ciąży i laktacji \cite{stiles2024}. Prawidłowa homeostaza opiera się na precyzyjnie regulowanej, dynamicznej równowadze między wchłanianiem w układzie pokarmowym, transportem we krwi, dystrybucją wewnątrzkomórkową i wydalaniem \cite{maares2020}. Główną drogą wydalania cynku jest przewód pokarmowy, przez który eliminowanych jest około 90\% wydalanego pierwiastka, głównie za pośrednictwem wydzielin trzustkowych i jelitowych; moczowa eliminacja cynku stanowi jedynie ułamek całkowitego obrotu \cite{maares2020, stiles2024}.
+
+\subsubsection*{Przyswajanie (absorpcja)}
+
+Absorpcja cynku zachodzi na całej długości jelita cienkiego, jednakże dominującym miejscem wchłaniania są jego proksymalne odcinki -- dwunastnica oraz jelito czcze \cite{maares2020, stiles2024}. Fizjologicznie odbywa się to za pośrednictwem transportu saturującego, który jest ściśle modyfikowany przez aktualny status cynku w ustroju. Podczas deficytów fizjologicznych frakcja wchłanianego jonu potrafi radykalnie wzrosnąć, osiągając u zwierząt eksperymentalnych nawet 90\% dostępnej dawki jelitowej, natomiast przy wysokim spożyciu odsetek ten spada do wartości rzędu 15--35\% \cite{hara2017, maares2020}. Mechanizmy adaptacyjne regulujące absorpcję obejmują zarówno szybką kontrolę potranslacyjną -- polegającą na przemieszczaniu transporterów na osi apikalno-bocznej -- jak i długoterminową regulację transkrypcji genów transporterowych \cite{kambe2015}.
+
+Kluczowym białkiem odpowiedzialnym za aktywny pobór jonów Zn\(^{2+}\) ze światła jelita przez błonę apikalną enterocytów jest transporter ZIP4 (kodowany przez gen \textit{SLC39A4}) \cite{kambe2015, maares2020, stiles2024}. Białko to wykazuje unikatową architekturę strukturalną: jego domena zewnątrzkomórkowa zawiera region bogaty w histydynę, który pełni rolę swoistego ,,przedprzełącznika'' wstępnie koncentrującego jony cynku przed ich transportem przez błonę \cite{kambe2015}. W warunkach niedoboru cynku ZIP4 ulega szybkiej mobilizacji z endosomów wewnątrzkomórkowych na błonę apikalną, co stanowi jeden z najszybszych mechanizmów adaptacyjnych ustroju do deficytów mikroelementu \cite{hara2017}. Wagę i krytyczną pozycję tego nośnika uwypukla rzadka choroba genetyczna o dziedziczeniu autosomalnym recesywnym -- \textit{Acrodermatitis enteropathica}. Mutacje zaburzające aktywność transportera ZIP4 prowadzą do niemal całkowitego braku możliwości wchłonięcia żywieniowego cynku, skutkując łysieniem, zmianami skórnymi, ciężkimi biegunkami oraz zagrożeniem życia noworodka \cite{hara2017, stiles2024}. Działanie ZIP4 na błonie szczytowej wspierane jest przez izoformę B dwukierunkowego transportera ZnT5, ułatwiającego lokalną regulację jelitową \cite{maares2020, stiles2024}.
+
+Efektywność wchłaniania determinowana jest również przez skład diety. Najpoważniejszym fizjologicznym inhibitorem tego procesu są fityniany -- sole kwasu fitynowego obecne m.in. w roślinach strączkowych i ziarnach zbóż. Przy naturalnym pH jelitowym tworzą one nierozpuszczalne, stabilne kompleksy powstrzymujące dyfuzję cynku \cite{maares2020}. Niekorzystnie na biodostępność cynku oddziałuje również nadmierne spożycie żelaza niehemowego oraz wapnia w formie suplementacyjnej, gdyż pierwiastki te konkurują o wspólne transportery białkowe w rąbku szczoteczkowym enterocytów. Korzystnie na wchłanianie oddziałują natomiast białka, rozkładane do niskocząsteczkowych peptydów i wolnych aminokwasów (zwłaszcza cysteina i histydyna tworzą z cynkiem lipofilne chelaty łatwo przenikające przez błonę), a także cytryniany obecne w niektórych produktach mlecznych \cite{maares2020, stiles2024}. Istotną rolę buforującą pełni ponadto wydzielina śluzowa pokrywająca nabłonek jelitowy -- mucyny wchodzące w jej skład posiadają zdolność do przejściowego wiązania cynku, co chroni enterocyty przed epizodami jego nagłego nadmiaru \cite{maares2020}.
+
+\subsubsection*{Transport}
+
+Wnikanie jonów Zn\(^{2+}\) do cytozolu enterocytów wiązałoby się z toksycznym działaniem wolnego minerału; dlatego niemal natychmiast są one wychwytywane przez bogate w reszty cysteinowe białka -- metalotioneiny (MT) -- pełniące funkcję wewnątrzkomórkowego bufora \cite{maares2020}. Metalotioneiny stanowią rodzinę niewielkich białek (MT-1 do MT-4) o masie 6--7~kDa, zdolnych do wiązania od 5 do 12 jonów cynku na cząsteczkę; ich ekspresja jest silnie indukowana przez cynk za pośrednictwem czynnika transkrypcyjnego MTF-1, co tworzy elegancki system ujemnego sprzężenia zwrotnego zabezpieczający komórkę przed toksycznym nagromadzeniem wolnego jonu \cite{hara2017, maares2020}. Prawidłowe włączenie przyswojonego cynku do układu krążenia wrotnego warunkowane jest asymetrycznym eksportem z enterocytu przez błonę podstawno-boczną, realizowanym przy udziale transportera ZnT1 (SLC30A1) \cite{kambe2015, maares2020, stiles2024}.
+
+Z chwilą przedostania się do przestrzeni naczyniowej jony cynku są neutralizowane przez białka osocza. Większość -- stanowiąca około 60--80\% cynku w płynach biologicznych -- jest odwracalnie i słabo związana z albuminą surowiczą, co czyni ją łatwo dostępnym rezerwuarem dla tkanek o wysokim zapotrzebowaniu. Mniejsza część ulega ścisłemu wiązaniu przez \(\alpha_2\)-makroglobulinę (około 20--30\%), a śladowe ilości transportowane są w luźnych kompleksach z aminokwasami i transferryną \cite{hara2017, maares2020, stiles2024}. Albumina pełni nie tylko funkcję nośnikową, lecz także regulacyjną -- jej powinowactwo do cynku jest wrażliwe na zmiany pH i stężenia kwasów tłuszczowych, co pozwala na dynamiczne uwalnianie cynku w warunkach kwasicy tkankowej towarzyszącej aktywnemu metabolizmowi \cite{stiles2024}. Pomimo tej rozległej dystrybucji tkankowej krew przechowuje zaledwie 0,1\% całkowitej puli cynku w organizmie \cite{hara2017, stiles2024}, co czyni pomiary surowicze stężenia cynku wskaźnikiem o ograniczonej wartości diagnostycznej dla oceny rzeczywistego statusu mineralnego ustroju.
+
+\subsubsection*{Magazynowanie i wewnątrzkomórkowe zagospodarowanie}
+
+Wiodącym rezerwuarem cynku w organizmie są mięśnie szkieletowe, w których retencjonowane jest około 50--60\% zmagazynowanej puli, co wynika przede wszystkim z ogromnej masy tej tkanki, a nie z wyjątkowo wysokiego stężenia cynku na jednostkę masy \cite{hara2017, stiles2024}. Struktury kostne odpowiadają za utrwalanie 30--36,7\% zasobów makroelementu, przy czym cynk osadzony w krysztale hydroksyapatytu stanowi długoterminowy rezerwuar trudno dostępny metabolicznie -- jego mobilizacja następuje wyłącznie w trakcie przebudowy kostnej osteoklastycznej i może być zaburzona w stanach przewlekłych niedoborów oraz u osób starszych \cite{hara2017, stiles2024}. Wątroba i skóra dysponują zasobami rzędu zaledwie 3--5\% każda \cite{hara2017, stiles2024}, co sprawia, że pomiary stężenia cynku we krwi mogą być mylącym wskaźnikiem jego rzeczywistego wysycenia w tkankach \cite{maares2020}.
+
+W rozdzielnictwie wewnątrzkomórkowym uczestniczą zintegrowane systemy 14 transporterów importowych z rodziny ZIP oraz 10 efluksowych z rodziny ZnT, wspomagane przez metalotioneiny \cite{hara2017, kambe2015}. Poszczególne izoformy ZnT wykazują ściśle określoną lokalizację subkomórkową: ZnT1 jest ekskluzywnie błonowy i odpowiada za wypływ cynku z komórki; ZnT2, ZnT4 i ZnT8 zakotwiczone są w błonach pęcherzyków endosomalnych i ziarnistości wydzielniczych; ZnT5, ZnT6 i ZnT7 koncentrują się w obszarze aparatu Golgiego, gdzie asystują podczas obowiązkowej metalacji nowo syntetyzowanych enzymów -- m.in. fosfatazy alkalicznej (TNAP) i karboksypeptydaz -- wymaganych do ich pełnej aktywacji \cite{hara2017, kambe2015}. W komórkach \(\beta\) wysepek Langerhansa izotyp ZnT8 wymusza skrajnie wysokie stężenie cynku w ziarnistościach sekretoryjnych (szacowane na poziomie dziesiątek milimolowych), niezbędne do krystalizacji i dojrzewania heksamerycznych kompleksów insulinowych \cite{hara2017, stiles2024}. Warianty genetyczne genu \textit{SLC30A8} kodującego ZnT8 zostały zidentyfikowane jako czynniki ryzyka cukrzycy typu 2 w szerokich badaniach asocjacji genomowych (GWAS), co bezpośrednio łączy zaburzenia transportu cynku z patogenezą tej choroby metabolicznej \cite{tamura2021}.
+
+% -----------------------------------------------------------
+\subsection{Aktywność przeciwnowotworowa, rearanżacja mikrośrodowiska i mechanizmy oporności}
+% -----------------------------------------------------------
+
+Rola cynku w patogenezie i progresji nowotworów charakteryzuje się wyraźnym dualizmem, a jego wpływ na progresję guza jest ściśle uzależniony od typu tkanki oraz profilu ekspresji specyficznych transporterów \cite{bafaro2017}. W raku prostaty obserwuje się drastyczny spadek poziomu cynku wynikający z obniżonej ekspresji białek ZIP1, ZIP2 i ZIP3. Proces ten jest kluczowy dla metabolicznego przeprogramowania komórki rakowej: w warunkach fizjologicznych cynk gromadzi się w cytozolu prostaty i hamuje aktywność akonitazy mitochondrialnej, blokując cykl Krebsa i ograniczając produkcję ATP do poziomów kompatybilnych wyłącznie z podstawowym metabolizmem komórkowym. Jego niedobór pozwala komórkom na intensyfikację oksydacyjnej fosforylacji niezbędnej do agresywnej proliferacji -- zjawisko to określa się jako ,,onkogeniczną utratę cynkowego hamulca'' \cite{bafaro2017}. Z kolei w raku piersi oraz raku trzustki obserwuje się zjawisko odwrotne -- nadekspresja transporterów ZIP4, ZIP6 (LIV-1) oraz ZIP10 koreluje z agresywnym fenotypem, indukcją przejścia nabłonkowo-mezenchymalnego (EMT) oraz wysokim potencjałem przerzutowym poprzez aktywację szlaku ERK1/2--Snail/Slug \cite{bafaro2017}. ZIP6 i ZIP10 działają przy tym synergistycznie: aktywowane przez STAT3 zwiększają wewnątrzkomórkowe stężenie cynku, który z kolei wzmacnia aktywność STAT3 w pętli dodatniego sprzężenia zwrotnego napędzającej migrację komórek nowotworowych \cite{bafaro2017, chen2024}.
+
+Szczególnie wyrafinowane mechanizmy wykorzystania cynku przez nowotwory opisali Ni i współpracownicy \cite{ni2022}. Korzystając z sekwencjonowania RNA pojedynczych komórek (scRNA-seq) w modelu raka płuca, zidentyfikowano specyficzną subpopulację fibroblastów asocjujących z guzem (CAF) o wysokiej ekspresji ZIP1. Po ekspozycji na chemioterapię (doksorubicynę lub paklitaksel) fibroblasty te pełnią rolę czynnego rezerwuaru cynku, transferowanego bezpośrednio do komórek nowotworowych przez złącza szczelinowe (ang. \textit{gap junctions}) zbudowane z koneksyny-43 (Cx43). Nagły napływ Zn\(^{2+}\) aktywuje kaskadę przeżyciową opartą na kinazie AKT, prowadząc do wzrostu ekspresji pompy ABCB1 (P-glikoproteiny), która aktywnie wyrzuca cząsteczki chemioterapeutyku poza komórkę \cite{ni2022}. Co istotne, blokada złączy szczelinowych antagonistą Cx43 lub genetyczne wyciszenie ZIP1 w fibroblastach przywracało wrażliwość komórek nowotworowych na doksorubicynę zarówno w warunkach \textit{in vitro}, jak i w mysich modelach ksenoprzeszczepowych, otwierając nowe możliwości terapeutyczne celowanego rozbrojenia cynkowego parasola ochronnego mikrośrodowiska guza \cite{ni2022}.
+
+Co więcej, Chasapis i in. \cite{chasapis2020} wskazują, że cynk jest niezbędny do stabilizacji struktury trzeciorzędowej białka supresorowego p53 -- najczęściej mutowanego genu w nowotworach ludzkich. Cynk koordynowany jest przez cztery ligandy aminokwasowe (Cys176, His179, Cys238, Cys242) w domenie wiążącej DNA p53; utrata tego jonu w wyniku niedoboru cynku lub obecności konkurencyjnych metali (np. kadmu) prowadzi do częściowego odwinięcia domeny i utraty zdolności do specyficznego wiązania sekwencji DNA. W konsekwencji geny docelowe p53 -- w tym kodujące inhibitory cyklu komórkowego (p21), proapoptotyczne białka (BAX, PUMA) i enzymy naprawy DNA -- przestają być aktywowane, co znosi barierę dla mutagenezy i promuje transformację nowotworową \cite{chasapis2020}.
+
+% -----------------------------------------------------------
+\subsection{Aktywność przeciwdrobnoustrojowa i systemy intoksykacji fagocytarnej}
+% -----------------------------------------------------------
+
+W sferze walki z patogenami organizm wykorzystuje cynk w ramach wyrafinowanej strategii odporności żywieniowej (ang. \textit{nutritional immunity}). Wessels i in. \cite{wessels2017} opisują ten proces jako dwukierunkowy mechanizm kontroli dostępu do metali. Po pierwsze, komórki gospodarza wydzielają białka wiążące cynk o wysokim powinowactwie, takie jak kalprotektyna (heterodimer S100A8/A9) oraz psoriasyna (S100A7). Poprzez sekwestrację jonów Zn\(^{2+}\) w przestrzeni zewnątrzkomórkowej organizm skutecznie ogranicza dostęp do cynku dla bakterii, uniemożliwiając im replikację DNA, funkcjonowanie enzymów metabolicznych oraz działanie wielu czynników wirulencji -- co jest szczególnie istotne w hamowaniu inwazji patogenów takich jak \textit{Clostridium difficile}, \textit{Staphylococcus aureus} czy \textit{Acinetobacter baumannii} \cite{wessels2017}. Kalprotektyna -- uwalniana w masywnych ilościach przez neutrofile i makrofagi w miejscu zakażenia -- jest zdolna do obniżenia dostępnego stężenia cynku w ognisku zapalnym poniżej progu niezbędnego do replikacji wielu patogenów, co czyni ją jednym z kluczowych mediatorów przeciwbakteryjnych odporności wrodzonej \cite{wessels2017}.
+
+Równolegle na poziomie wewnątrzkomórkowym makrofagi i neutrofile wykorzystują cynk jako agresywną broń biologiczną. Kim i Lee \cite{kimlee2021} szczegółowo analizują zjawisko, w którym po fagocytozie bakterii (np. \textit{Mycobacterium tuberculosis}) dochodzi do gwałtownego, aktywnego pompowania jonów cynku do fagosomu przez transportery ZnT1 oraz pompę ATP-azową typu P (ATP7A). Tak wysokie stężenie wolnego cynku wywołuje u patogenu zjawisko mismetalacji -- cynk wypiera jony żelaza i manganu z ich centrów aktywnych w enzymach metabolicznych i dysmutazach ponadtlenkowych bakterii, co paraliżuje ich metabolizm i prowadzi do śmierci komórkowej \cite{kimlee2021}. Proces ten jest szczególnie efektywny wobec bakterii pozbawionych wydajnych systemów eksportu cynku -- takich jak \textit{Streptococcus pneumoniae} czy \textit{Haemophilus influenzae} -- które nie potrafią skutecznie usuwać nadmiaru tego jonu z własnej cytoplazmy. Ponadto cynk w cytozolu fagocytów jest niezbędny do generowania wybuchu tlenowego poprzez aktywację oksydazy NADPH; jego niedobór drastycznie upośledza zdolność do tworzenia zewnątrzkomórkowych pułapek neutrofilowych (NETs), co skutkuje obniżoną odpornością na infekcje grzybicze, zwłaszcza wywołane przez \textit{Aspergillus fumigatus} \cite{wessels2017}. Chasapis i in. \cite{chasapis2020} podkreślają, że cynk wykazuje również bezpośrednie działanie antywirusowe poprzez hamowanie polimerazy RNA wirusów oraz proteaz 3CL odpowiedzialnych za dojrzewanie wirionów, co ma znaczenie w skracaniu czasu trwania infekcji dróg oddechowych oraz biegunek u dzieci.
+
+% -----------------------------------------------------------
+\subsection{Regulacja przeciwkrzepliwa, homeostaza naczyniowa i stabilizacja śródbłonka}
+% -----------------------------------------------------------
+
+Wpływ cynku na układ krążenia i procesy hemostazy jest głęboko osadzony w biologii komórek śródbłonka oraz dynamice płytek krwi \cite{tamura2021}. Na poziomie molekularnym cynk hamuje apoptozę komórek śródbłonka indukowaną przez prozapalną cytokinę TNF-alfa oraz nasycone kwasy tłuszczowe, co zapobiega odsłonięciu warstwy podśródbłonkowej naczyń i inicjacji kaskady krzepnięcia. Mechanizm protekcyjny obejmuje stabilizację białka antyapoptotycznego Bcl-2 oraz hamowanie aktywacji prokaspaz 3 i 9 w komórkach śródbłonka wystawionych na stres metaboliczny \cite{tamura2021, costa2023}.
+
+Fundamentalnym mechanizmem ochrony naczyniowej jest rola cynku jako krytycznego kofaktora śródbłonkowej syntazy tlenku azotu (eNOS). Costa i in. \cite{costa2023} wyjaśniają, że jony cynku stabilizują strukturę dimeru eNOS poprzez koordynację reszt cysteinowych w miejscu Zn\(^{2+}\)-DTNB na interfejsie monomerów, tworząc unikalny czwórdzielny klaster cynkowy. W stanach deficytu cynku dochodzi do odsprzężenia eNOS (ang. \textit{eNOS uncoupling}), co skutkuje produkcją toksycznych rodników ponadtlenkowych zamiast ochronnego tlenku azotu (NO) i prowadzi do paradoksalnego zwiększenia stresu oksydacyjnego przez enzym, który w warunkach fizjologicznych go zwalcza \cite{costa2023}. Jako najsilniejszy naturalny czynnik rozszerzający naczynia i hamujący agregację płytek, NO odgrywa kluczową rolę w prewencji nadkrzepliwości i nadciśnienia tętniczego; jego deficyt wynikający z niedoboru cynku bezpośrednio sprzyja powstawaniu powikłań naczyniowych. Ponadto cynk oddziałuje bezpośrednio na trombocyty -- poprzez modulację wewnątrzkomórkowych poziomów wapnia oraz wpływ na kinazy białkowe ogranicza nadmierną reaktywność płytek na agonisty takie jak ADP czy kolagen \cite{tamura2021}. W kontekście metabolicznym cynk uwalniany z pęcherzyków wydzielniczych komórek \(\beta\) trzustki, krążąc we krwi wrotnej w wysokich stężeniach, wykazuje bezpośrednie działanie hamujące na wydzielanie glukagonu przez komórki \(\alpha\) wysepek -- mechanizm ten, określany jako ,,sygnalizacja paraendokrynna cynkiem'', stanowi dodatkowy element regulacji glikemii niezależny od insuliny \cite{tamura2021}. Stabilny poziom cynku zapobiega również przedwczesnej aktywacji czynnika XII (czynnika Hagemana) inicjującego wewnętrzny szlak krzepnięcia, co utrzymuje krew w stanie fizjologicznej płynności.
+
+% -----------------------------------------------------------
+\subsection{Biologia redoks i mechanizmy antyoksydacyjne cynku}
+% -----------------------------------------------------------
+
+Mimo że cynk jest chemicznie bierny pod względem redoksowym (konfiguracja 3d\(^{10}\) uniemożliwia wymianę elektronów), Maret \cite{maret2019} definiuje go jako centralny regulator statusu oksydacyjnego komórki poprzez koncepcję cynkowych przełączników redoks (ang. \textit{redox zinc switches}). System ten jest nierozerwalnie związany z metalotioneinami (MT) -- białkami o masie około 6--7~kDa, wiążącymi do siedmiu jonów cynku poprzez reszty cysteinowe. W momencie wystąpienia stresu oksydacyjnego reaktywne formy tlenu (ROS) -- zwłaszcza nadtlenek wodoru i kwas podchlorawy -- utleniają reszty tiolowe metalotionein, tworząc mostki dwusiarczkowe, co powoduje kontrolowane uwalnianie jonów Zn\(^{2+}\) do cytozolu. Ilość uwolnionego cynku jest ściśle proporcjonalna do intensywności sygnału oksydacyjnego, tworząc precyzyjny, stopniowalny mechanizm transdukcji sygnału \cite{maret2019}.
+
+Uwolniony cynk pełni funkcję wtórnego przekaźnika sygnałowego, aktywując czynnik transkrypcyjny Nrf2 (ang. \textit{Nuclear factor erythroid 2-related factor 2}) poprzez hamowanie jego represora KEAP1. Nrf2 przemieszcza się do jądra komórkowego i wiąże z elementem odpowiedzi antyoksydacyjnej (ARE) w promotorach genów kodujących endogenne antyoksydanty: oksygenazę hemową-1 (HO-1), peroksyredoksynę 1 i 2, tioredoksynę oraz syntazę glutationu \cite{maret2019}. Jak wskazują Hernández-Camacho i in. \cite{hernandezcamacho2020}, proces ten jest szczególnie istotny w tkance mięśniowej podczas intensywnego wysiłku fizycznego, gdzie cynk chroni grupy sulfhydrylowe białek kurczliwych (miozyny, aktyny i tropomiozyny) przed nieodwracalnym utlenieniem przez ROS generowane przez mitochondria mięśniowe pracujące na granicy wydajności. Co więcej, cynk jest niezbędnym składnikiem strukturalnym dysmutazy ponadtlenkowej Cu/Zn-SOD (SOD1) -- enzymu neutralizującego anion ponadtlenkowy; jego niedobór prowadzi do destabilizacji tego enzymu, akumulacji uszkodzonych białek karbonylowanych i stresu retikulum endoplazmatycznego, co ostatecznie indukuje procesy degeneracyjne i przyspiesza starzenie się tkanek \cite{hernandezcamacho2020}. Chasapis i in. \cite{chasapis2020} sugerują, że utrzymanie wysokiego poziomu cynku wewnątrzkomórkowego może bezpośrednio zapobiegać pęknięciom nici DNA wywołanym przez wolne rodniki, ponieważ cynk stabilizuje strukturę chromatyny poprzez wiązanie z kwasowymi grupami fosforanowymi DNA i hamowanie reakcji Fentona katalizowanych przez żelazo -- co ma kluczowe znaczenie w prewencji chorób neurodegeneracyjnych, takich jak choroba Alzheimera czy choroba Parkinsona, gdzie obserwuje się poważne zaburzenia dystrybucji metali w mózgu.
+
+% -----------------------------------------------------------
+\subsection{Wpływ na biologię fibroblastów i architekturę cytoszkieletu}
+% -----------------------------------------------------------
+
+Oddziaływanie cynku na fibroblasty ujawnia jego fundamentalną rolę w procesach regeneracji tkanek, gojenia ran oraz mechanosensytywności komórek. Hansson \cite{hansson1996} w badaniach na linii Swiss 3T3 wykazał, że zewnątrzkomórkowe jony cynku wykazują działanie mimetyczne wobec czynników wzrostu: poprzez aktywację kaskady kinaz MAP (ERK1/2) oraz indukcję fosforylacji tyrozynowej białek stymulują fibroblasty do podziałów i migracji. Mechanizm ten polega na selektywnym i odwracalnym hamowaniu aktywności fosfataz tyrozynowych (PTP) na powierzchni komórek poprzez koordynację cynku z resztami cysteinowymi w centrum aktywnym tych enzymów -- co w efekcie amplifikuje i wydłuża sygnały płynące z receptorów dla czynników wzrostu PDGF i EGF \cite{hansson1996}. Warto podkreślić, że efekt ten jest ściśle zależny od dawki: stężenia cynku w zakresie nanomolarnym stymulują proliferację fibroblastów, podczas gdy stężenia mikromolarne hamują ją i indukują apoptozę, co sugeruje, że lokalne stężenie cynku w mikrośrodowisku rany może precyzyjnie regulować przejście między fazą proliferacyjną a różnicowaniem w procesie gojenia \cite{hansson1996, hernandezcamacho2020}.
+
+Strukturalne znaczenie cynku dla fibroblastów opisał zespół Pérez-Sali \cite{perezsala2015}. Wykazano, że organizacja sieci wimentyny -- głównego filamentu pośredniego cytoszkieletu tych komórek -- jest bezwzględnie zależna od wiązania cynku. Wimentyna posiada unikalną resztę cysteinową w pozycji 328 (C328), służącą jako precyzyjny sensor stężenia cynku; jej interakcja z Zn\(^{2+}\) jest niezbędna dla prawidłowej polimeryzacji włókien wimentyny i ich reorganizacji w odpowiedzi na stres mechaniczny lub oksydacyjny \cite{perezsala2015}. Co szczególnie interesujące, reszta C328 jest wrażliwa zarówno na cynk, jak i na warunki oksydacyjne -- jej utlenienie do sulfonamidu przez silne utleniacze całkowicie blokuje zdolność do wiązania cynku, co sprzęga redoksowy stan komórki z dynamiką jej cytoszkieletu. Deplecja cynku za pomocą chelatorów, takich jak TPEN, prowadzi do gwałtownej dezasemblacji sieci wimentynowej, co upośledza mobilność komórek, dystrybucję organelli (lizosomów, mitochondriów, aparatu Golgiego) i zdolność do usuwania zdenaturowanych białek poprzez formowanie agresomów \cite{perezsala2015}. Wyniki te wskazują, że cynk jest nie tylko paliwem dla proliferacji fibroblastów, lecz także głównym architektem ich wewnętrznej struktury i mechanicznej integralności. Dodatkowo Hernández-Camacho i in. \cite{hernandezcamacho2020} wskazują, że cynk reguluje różnicowanie komórek satelitarnych w mięśniach poprzez wpływ na czynniki transkrypcyjne MyoD i Myf5, a jego niedobór prowadzi do upośledzenia miogenezy i osłabionej zdolności regeneracyjnej tkanki mięśniowej po urazach mechanicznych.
+
+% -----------------------------------------------------------
+\subsection{Działanie immunomodulacyjne i rola cynku jako strażnika odporności}
+% -----------------------------------------------------------
+
+Układ immunologiczny jest systemem najbardziej czułym na wahania poziomu cynku, co Wessels i in. \cite{wessels2017} określają mianem funkcji \textit{gatekeepera} (strażnika) odporności. Cynk moduluje zarówno odporność wrodzoną, jak i nabytą, wpływając na każdy etap odpowiedzi immunologicznej -- od aktywacji limfocytów po produkcję przeciwciał i tworzenie pamięci immunologicznej. Hojyo i Fukada \cite{hojyo2016} opisują zjawisko \textit{fali cynkowej} (ang. \textit{zinc wave}), pojawiającej się w komórkach takich jak mastocyty czy limfocyty T tuż po ich aktywacji przez receptor Fc\(\varepsilon\)RI lub TCR. Nagły wyrzut jonów Zn\(^{2+}\) z magazynów wewnątrzkomórkowych -- głównie z retikulum endoplazmatycznego -- uruchamia kaskady kinazowe (w tym JAK-STAT i MAPK) i produkcję cytokin prozapalnych (IL-6, TNF-alfa), stanowiąc szybki sygnał o charakterze parakrynnym jeszcze przed aktywacją transkrypcji genów cytokinowych \cite{hojyo2016}. W mastocytach fala cynkowa pojawia się w ciągu 1--2 minut od stymulacji, co dowodzi, że cynk działa jak ultraszybki ,,drugi przekaźnik'' sygnalizacji immunologicznej, dorównując w tej roli jonom wapnia.
+
+Kluczowym aspektem immunomodulacyjnym jest rola cynku w polaryzacji limfocytów T. Odpowiedni poziom cynku sprzyja powstawaniu limfocytów T regulatorowych (T\textsubscript{reg}) poprzez stabilizację czynnika FoxP3 i hamowanie aktywności deacetylazy SIRT1. Jednocześnie cynk skutecznie hamuje różnicowanie w kierunku prozapalnych komórek Th17 poprzez supresję szlaku sygnałowego STAT3 i ograniczenie ekspresji ROR\(\gamma\)t -- kluczowego czynnika transkrypcyjnego linii Th17 \cite{kimlee2021}. Niedobór cynku prowadzi do utraty tej precyzyjnej równowagi, czego konsekwencją jest przewlekły stan zapalny, nadprodukcja cytokin i zwiększona podatność na choroby autoimmunologiczne, takie jak reumatoidalne zapalenie stawów, toczniowe zapalenie nerek czy nieswoiste zapalenia jelit \cite{wessels2017}. W komórkach dendrytycznych (DCs) cynk reguluje proces prezentacji antygenu: obniżenie poziomu cytozolowego cynku po ekspozycji na LPS -- za pośrednictwem aktywacji transportera ZIP6 -- jest warunkiem koniecznym do prawidłowego formowania i transportu cząsteczek MHC-II z endolizosomów na powierzchnię komórek, a więc do efektywnego uruchomienia odpowiedzi nabytej \cite{hojyo2016}. Kompleksowość tych interakcji, uwzględniająca parakrynną sygnalizację cynkową poprzez receptor sprzężony z białkiem G -- GPR39 (ZnR) -- aktywowany przez cynk uwalniany synaptycznie i ze śródbłonka, stawia cynk w centrum nowoczesnej immunologii molekularnej jako pierwiastek decydujący o jakości, adekwatności i rozdzielczości odpowiedzi immunologicznej \cite{levaot2018}.
+
+% ============================================================
+\section{Flawanony jako ligandy i ich potencjał biologiczny}
+% ============================================================
+
+Flawanony, stanowiące specyficzną i wysoce bioaktywną podklasę polifenoli roślinnych, odgrywają fundamentalną rolę we współczesnej chemii medycznej oraz farmakologii molekularnej, funkcjonując jako wszechstronne ligandy o szerokim spektrum działania \cite{williamson2018}. Potencjał biologiczny tej grupy związków wykracza daleko poza klasycznie rozumiane właściwości przeciwutleniające, obejmując złożone procesy modulacji wewnątrzkomórkowych szlaków sygnalizacyjnych, epigenetyczną regulację ekspresji genów, oddziaływanie z receptorami jądrowymi oraz ingerencję w dynamikę cytoszkieletu komórkowego, co czyni je obiecującym obiektem badań w kontekście celowanych terapii chorób cywilizacyjnych \cite{kopustinskiene2020}. Współczesne interdyscyplinarne badania nad flawanonami integrują biologię strukturalną z farmakokinetyką, modelowaniem molekularnym i zaawansowaną syntezą chemiczną nowych pochodnych, które poprzez celowane modyfikacje strukturalne osiągają maksymalne powinowactwo do specyficznych celów molekularnych -- w tym enzymów, receptorów i kwasów nukleinowych \cite{santos2020}. Szczególnym obszarem zainteresowania stała się wzajemna potencjalizacja aktywności biologicznej flawanonów i cynku, wynikająca z opisanych powyżej zdolności chelatacyjnych tych związków.
+
+% -----------------------------------------------------------
+\subsection{Budowa i właściwości fizykochemiczne flawanonów}
+% -----------------------------------------------------------
+
+Podstawowa architektura molekularna flawanonów opiera się na szkielecie 2-fenylochroman-4-onu, złożonym z dwóch pierścieni aromatycznych (A i B) połączonych centralnym, heterocyklicznym pierścieniem piranowym C. Najważniejszą cechą strukturalną odróżniającą flawanony od spokrewnionych flawonów jest całkowite nasycenie wiązania między atomami węgla C2 i C3 w pierścieniu C, co przerywa sprzężenie rozległego układu wiązań $\pi$ i nadaje cząsteczce znaczną elastyczność konformacyjną oraz unikalną trójwymiarową topologię, wyraźnie odmienną od płaskiej architektury flawonów. Ta nieplanarna geometria determinuje odmienny profil oddziaływań z białkami docelowymi i decyduje o innej selektywności wiązania z hydrofobowymi kieszeniami enzymów w porównaniu z planarnymi polifenolami \cite{najmanova2019}. Obecność nasyconego wiązania wprowadza jednocześnie centrum chiralne przy atomie C2, prowadząc do występowania dwóch odrębnych enancjomerów. W źródłach naturalnych -- takich jak owoce cytrusowe, pomidory, mięta pieprzowa i wiśnie -- dominują niemal wyłącznie formy o konfiguracji (2S), co ma decydujący wpływ na ich rozpoznawanie przez stereospecyficzne transportery błonowe oraz enzymy metaboliczne \cite{najmanova2019}. Enancjoselektywność metabolizmu flawanonów jest dobrze udokumentowana: (2S)-naringenina jest metabolizowana przez glukuronylotransferazy UGT znacznie szybciej niż jej (2R)-odpowiednik, co implikuje różne profile biodostępności i czas biologicznego półtrwania \cite{williamson2018, najmanova2019}.
+
+Właściwości fizykochemiczne i profil farmakologiczny flawanonów podlegają ścisłej kontroli poprzez wzorzec substytucji na pierścieniach aromatycznych, gdzie kluczową rolę odgrywają grupy hydroksylowe, metoksylowe oraz łańcuchy izoprenowe \cite{santos2020}. Aglikon o charakterze lipofilnym -- taki jak naringenina czy hesperetyna -- wykazuje wysoką zdolność do penetracji barier biologicznych, w tym dwuwarstwy lipidowej błon komórkowych, a wartości współczynnika podziału log~P dla typowych aglikonów mieszczą się w zakresie 1,5--3,0, plasując te związki w optymalnym oknie farmakokinetycznym \cite{najmanova2019}. Z kolei glikozylacja prowadząca do naturalnych form takich jak naringina (naringenina-7-glikozyd) czy hesperydyna (hesperetyna-7-rutozyd) drastycznie zmienia polarność cząsteczek (log~P obniża się do wartości ujemnych), ograniczając bierną dyfuzję i uzależniając wchłanianie od aktywności hydrolitycznej laktazy rąbka szczoteczkowego (LPH) w jelicie cienkim i $\beta$-glukozydaz mikroflory okrężnicy \cite{williamson2018}.
+
+Szczególne nadzieje wiąże się z chemią syntetyczną i celowanymi modyfikacjami strukturalnymi. Nowatorskie ditiokarbaminiany flawanonów, w których dołączenie grup ditiokarbaminowych oraz strategiczne podstawienie pierścienia benzopiranowego atomami halogenów przebudowuje mapę gęstości elektronowej cząsteczki, wykazują wielokrotnie zwiększoną zdolność wymiatania wolnych rodników i poprawioną aktywność antyfungalną \cite{birsa2024a, birsa2024b}. Halogeny -- szczególnie fluor i chlor -- poprzez działanie efektu indukcyjnego i mezomerycznego wpływają na polaryzację wiązań i zwiększają stabilność wewnątrzkomórkowych rodników enolanowych, a jednocześnie modyfikują lipofilność i zdolność penetracji błon komórkowych \cite{birsa2024a}. Procesy prenylacji, polegające na wprowadzaniu lipofilnych łańcuchów bocznych o zróżnicowanej długości (jak w likoflawanonie izolowanym z \textit{Glycyrrhiza glabra}), fundamentalnie zmieniają kinetykę dystrybucji tkankowej leku i jego zdolność do penetracji błon mitochondrialnych \cite{frattaruolo2024}.
+
+% -----------------------------------------------------------
+\subsection{Aktywność biologiczna flawanonów}
+% -----------------------------------------------------------
+
+\subsubsection{Aktywność przeciwnowotworowa}
+
+Aktywność przeciwnowotworowa flawanonów opiera się na selektywnej i plejotropowej modulacji szlaków sygnalizacyjnych, przy jednoczesnym zachowaniu niskiej toksyczności wobec tkanek prawidłowych \cite{kopustinskiene2020}. W badaniach na modelach raka piersi (linie MCF-7 i MDA-MB-231) dowiedziono, że prenylowane pochodne, takie jak likoflawanon izolowany z \textit{Glycyrrhiza glabra}, głęboko ingerują w bioenergetykę mitochondriów: przenikając do wewnętrznej błony mitochondrialnej komórek nowotworowych, drastycznie obniżają jej potencjał elektrochemiczny (\(\Delta\Psi_m\)), co blokuje syntezę ATP przez ATP-azę mitochondrialną, wyzwala uwolnienie cytochromu~c do cytozolu i uruchamia kaskadę kaspaz charakterystyczną dla wewnątrzpochodnego szlaku apoptozy \cite{frattaruolo2024}. Co istotne, likoflawanon wykazuje selektywność wobec linii nowotworowych Triple Negative (MDA-MB-231) wobec prawidłowych komórek MCF-10A, co czyni go szczególnie interesującym kandydatem na lek w jednym z najtrudniejszych terapeutycznie podtypów raka piersi.
+
+Analizy na liniach raka jelita grubego (HCT-116 i HT-29) z użyciem syntetycznych pochodnych chromanonowych wykazały zdolność tych cząsteczek do celowanego generowania reaktywnych form tlenu w cytozolu komórki nowotworowej, prowadząc do nienaprawialnych uszkodzeń nici DNA (pęknięcia dwuniciowe weryfikowane testem $\gamma$H2AX) oraz trwałego zatrzymania cyklu komórkowego w punktach kontrolnych G1/S i G2/M \cite{hikisz2024}. Towarzyszące temu obniżenie ekspresji cykliny D1 i cykliny B1 przy jednoczesnym wzroście poziomu inhibitorów CDK (p21\(^{Waf1/Cip1}\) i p27\(^{Kip1}\)) tworzy wielopoziomowy blok proliferacyjny, który prowadzi komórkę nowotworową do katastrof mitotycznych i nienaprawialnej apoptozy \cite{hikisz2024}. Badania zależności struktura-aktywność (SAR) wśród syntetycznych chalkonów i flawanonów podkreślają, że wprowadzenie grup metoksylowych na pierścieniu B potęguje cytotoksyczność wobec ludzkiego raka nerki do wartości IC\textsubscript{50} porównywalnych ze standardowymi cytostatykami klinicznymi \cite{cabrera2007}.
+
+\subsubsection{Aktywność przeciwdrobnoustrojowa}
+
+W obliczu globalnego kryzysu antybiotykooporności flawanony wykazują specyficzne właściwości przeciwdrobnoustrojowe polegające głównie na bezpośredniej ingerencji w strukturę osłon komórkowych patogenów \cite{kopustinskiene2020}. Lipofilny charakter tych związków, wzmocniony w przypadku pochodnych prenylowanych i halogenowanych, umożliwia ich interkalację w obrębie fosfolipidowej błony cytoplazmatycznej bakterii Gram-dodatnich, w tym niebezpiecznych szczepów gronkowca złocistego opornego na metycylinę (MRSA) i enterokoków opornych na wankomycynę (VRE) \cite{santos2020}. Oddziaływania te zaburzają ciekłokrystaliczną organizację dwuwarstwy lipidowej, zmieniają jej płynność i selektywną przepuszczalność, co prowadzi do letalnego wycieku jonów potasu i fosforanów -- obserwowanego jako szybkie zakwaszenie podłoża hodowlanego po ekspozycji na minimalne stężenie hamujące (MIC) flawanonu \cite{santos2020}. Ponadto flawanony zakłócają procesy komunikacji międzykomórkowej (\textit{quorum sensing}) poprzez hamowanie syntazy N-acylohomoserynoalaktonów (AHL-syntazy) i receptorów LuxR, skutecznie hamując wydzielanie matrycy egzopolisacharydowej i uniemożliwiając formowanie trwałego biofilmu \cite{kopustinskiene2020}. Zjawisko to ma ogromne znaczenie kliniczne, ponieważ pozbawione ochrony biofilmowej kolonie bakteryjne stają się podatne na działanie konwencjonalnych antybiotyków w terapiach skojarzonych, a same flawanony wykazują zdolność dezintegracji dojrzałych biofilmów \textit{in vitro} przy stężeniach zbliżonych do ich MIC.
+
+\subsubsection{Aktywność przeciwkrzepliwa}
+
+Kardioprotekcyjny potencjał flawanonów, w szczególności naringeniny, opiera się na precyzyjnym hamowaniu sygnalizacji wewnątrz płytek krwi, fundamentalnie różniącym się od mechanizmu działania klasycznych leków przeciwzakrzepowych (heparyna, warfaryna) \cite{tamer2022}. Związki te wykazują wysokie powinowactwo do katalitycznych domen kinazy fosfatydyloinozytolu-3 (PI3K$\gamma$ i PI3K$\beta$) oraz kinazy Akt, skutecznie blokując ich aktywację po stymulacji agregacyjnej wywołanej kolagenem, ADP lub tromboksanem A\textsubscript{2} \cite{huang2021}. Naringenina działa równocześnie jako allosteryczny aktywator cyklaz nukleotydowych, doprowadzając do akumulacji cAMP i cGMP w cytoplazmie płytek; cykliczne przekaźniki wtórne aktywują kinazy PKA i PKG, które fosforylują białka regulatorowe (VASP, IP\textsubscript{3}R) blokujące mobilizację jonów wapnia z gęstego układu kanalikowego. Bez wzrostu stężenia Ca\(^{2+}\) niemożliwa jest zmiana kształtu płytki, reorganizacja aktyny i degranulacja ziarnistości alfa zawierających czynniki prozakrzepowe \cite{huang2021}. Badania na modelach zwierzęcych wykazują, że takie wielotorowe działanie skutecznie hamuje formowanie zakrzepów tętniczych \textit{in vivo} przy dawkach nieprzedłużających czasu krwawienia, co sugeruje selektywną blokadę patologicznej nadaktywności płytek bez zaburzania fizjologicznej hemostazy \cite{huang2021}. Ponadto flawanony cytrusowe aktywnie regulują metabolizm lipidów, nasilając odwrócony transport cholesterolu przez aktywację receptora LXR i indukcję ekspresji ABCA1 -- kluczowego białka effluksu cholesterolu z makrofagów piankowatych blaszki miażdżycowej -- co potęguje ich efekt przeciwmiażdżycowy \cite{yang2022}.
+
+\subsubsection{Aktywność antyoksydacyjna}
+
+Flawanony realizują funkcje antyoksydacyjne poprzez mechanizmy transferu atomu wodoru (HAT) oraz transferu pojedynczego elektronu (SET), a ich efektywność zależy krytycznie od wzorca hydroksylacji i podstawień elektronoakceptorowych lub elektronodonorowych na pierścieniach aromatycznych \cite{santos2020}. Analiza syntetycznych 3-ditiokarbaminianów flawanonów pozwoliła na głębokie ilościowe zrozumienie zależności SAR w tym kontekście, wykraczające poza jakościowe obserwacje dostępne dla naturalnych aglikonów. Wprowadzenie atomów halogenu w pozycji \textit{para} pierścienia B \cite{birsa2024a} lub w pozycji C-8 pierścienia benzopiranowego \cite{birsa2024b} wywołuje silny efekt indukcyjny wyciągający elektrony z węgla C2, obniżając energię dysocjacji wiązania O--H grupy hydroksylowej przy C5 i ułatwiając jej homolityczne oderwanie przez rodnik DPPH lub ABTS. Obliczenia DFT potwierdzają, że fluor w pozycji \textit{para} obniża energię dysocjacji wiązania O--H grupy 5-OH o około 3--5~kJ/mol w stosunku do niemodyfikowanego analogu, co bezpośrednio przekłada się na szybszą kinetykę zmiatania wolnych rodników \cite{birsa2024a}. Kolorymetryczne analizy z zastosowaniem rodników DPPH, ABTS oraz testu FRAP dowiodły, że zmodyfikowane w ten sposób cząsteczki wykazują zdolność wymiatania wolnych rodników wielokrotnie przewyższającą aktywność standardowych antyutleniaczy przemysłowych (BHT) i kwasu askorbinowego, zapewniając niezrównaną ochronę błon komórkowych przed peroksydacją lipidów \cite{birsa2024a, birsa2024b}.
+
+\subsubsection{Wpływ na biologię fibroblastów i cytoszkielet}
+
+Zaawansowane preparaty kosmeceutyczne zawierające hesperydynę z niacynamidem wykazują zdolność do silnej stymulacji aktywności metabolicznej ludzkich fibroblastów skóry właściwej, skutkując intensyfikacją transkrypcji genów kolagenu typu I (\textit{COL1A1} i \textit{COL1A2}) oraz fibronektyny, a także przyspieszeniem migracji komórkowej i zamknięcia rany \cite{wessels2012}. Mechanizm działania hesperydyny w fibroblastach obejmuje aktywację receptora TGF-$\beta$1 i fosforylację Smad2/3, co bezpośrednio stymuluje transkrypcję genów fibrylogennych, a jednocześnie hamuje aktywność MMP-1 i MMP-3 odpowiedzialnych za degradację macierzy zewnątrzkomórkowej \cite{wessels2012}. Badania histopatologiczne na modelach chirurgicznych gojenia u zwierząt potwierdziły, że suplementacja hesperydyną optymalizuje architekturę tworzącej się macierzy zewnątrzkomórkowej, zwiększa gęstość usieciowania kolagenu i znacząco przyspiesza angiogenezę -- co jest szczególnie istotne w modelach gojenia ran o zaburzonej waskularyzacji, takich jak rany cukrzycowe \cite{namdar2025}. Paradoksalnie prostsze strukturalnie analogi -- takie jak 4-hydroksyflawanon -- wykazują selektywne hamowanie nadmiernej syntezy kolagenu bez objawów cytotoksyczności; mechanizm ten opiera się na interferencji z szlakiem TGF-$\beta$/Smad na poziomie receptorowym, co otwiera drogę do zastosowania w terapiach celowanych zapobiegających tworzeniu bliznowców i włóknieniu narządowemu (wątroby, nerki, płuca) \cite{stipcevic2006}.
+
+\subsubsection{Aktywność immunomodulacyjna}
+
+Flawanony stanowią skuteczne regulatory układu immunologicznego, działające na wielu poziomach bez ryzyka wywołania głębokiej immunosupresji charakterystycznej dla kortykosteroidów \cite{kopustinskiene2020}. Suplementacja hesperydyną u zwierząt poddanych wyczerpującemu wysiłkowi fizycznemu skutecznie zapobiega powysiłkowemu spadkowi populacji limfocytów T CD4\(^+\) i CD8\(^+\) oraz komórek Natural Killer (NK) w krwi obwodowej, a jednocześnie normalizuje stosunek komórek Th1/Th2 zaburzony przez ekstremalny stres fizyczny \cite{ruiz2020}. Równolegle obserwuje się drastyczne obniżenie stężenia krążących cytokin prozapalnych -- IL-6, TNF-alfa i IL-1$\beta$ -- przy wzroście poziomu przeciwzapalnej IL-10, co sugeruje selektywne przesunięcie odpowiedzi immunologicznej w kierunku fenotypu regulatorowego \cite{ruiz2020}. Na poziomie śluzówkowego układu odpornościowego flawanony stymulują komórki kępek Peyera do produkcji immunoglobuliny sIgA -- pierwszej linii obrony przed patogenami enteralnymi -- co jest kluczowe dla utrzymania homeostazy mikrobioty i integralności bariery jelitowej \cite{camps2017}. Ponadto metylowane pochodne flawanonów skutecznie hamują ekspresję cząsteczek adhezyjnych VCAM-1 i ICAM-1 na powierzchni linii nowotworowych i komórek śródbłonka, uniemożliwiając transendotelialną migrację neutrofilów i monocytów do ognisk zapalnych lub nowotworowych; efekt ten realizowany jest poprzez supresję aktywności NF-$\kappa$B i hamowanie fosforylacji I$\kappa$B$\alpha$ \cite{klosek2023}.
+
+% -----------------------------------------------------------
+\subsection{Zdolności chelatujące flawanonów i ich znaczenie biologiczne}
+% -----------------------------------------------------------
+
+Zdolność flawanonów do tworzenia trwałych kompleksów koordynacyjnych z jonami metali przejściowych stanowi fundament ich zaawansowanej aktywności fizjologicznej oraz antyoksydacyjnej i bezpośrednio łączy chemię tych związków z biologią cynku omówioną w poprzedniej sekcji \cite{santos2020}. Molekuła flawanonu wyposażona jest w kilka topologicznie wyspecjalizowanych układów donorowych elektronów. Najbardziej stabilnym i o najwyższej stałej trwałości miejscem koordynacji jest domena złożona z grupy hydroksylowej przy atomie C5 w ścisłym sprzężeniu przestrzennym z grupą karbonylową przy C4, tworząca układ $\beta$-keto-enolowy -- tzw. domenę 5-OH/4C=O \cite{stipcevic2006, santos2020}. Gdy kation metalu przejściowego -- np. Zn\(^{2+}\), Fe\(^{2+/3+}\), Cu\(^{2+}\), Mn\(^{2+}\) lub Al\(^{3+}\) -- zbliża się do tej struktury, wolne pary elektronowe atomów tlenu formują wysoce trwały, sześcioczłonowy pierścień chelatowy o stałych trwałości kompleksu rzędu 10\(^{5}\)--10\(^{8}\)~M\(^{-1}\), oporny na fizjologiczne wahania pH w zakresie 5--8. W podgrupie flawanonoli (3-hydroksyflawanonów) dodatkowym centrum koordynacyjnym staje się układ grupy 3-hydroksylowej i 4-karbonylowej, umożliwiający powstawanie wielordzeniowych kompleksów polimerowych o zróżnicowanej geometrii przestrzennej -- tetraedrycznej lub oktaedrycznej -- w zależności od ładunku i preferencji koordynacyjnych kationu \cite{stipcevic2006}.
+
+Medyczne i biochemiczne znaczenie chelatowania metali jest kluczowe w prewencji chorób przewlekłych i schorzeń neurodegeneracyjnych. W stanach patologicznej deregulacji komórkowej (np. niedokrwienie-reperfuzja, neurodegeneracja, hemochromatoza) wolne jony żelaza i miedzi katalizują destrukcyjne reakcje Fentona (Fe\(^{2+}\) + H\textsubscript{2}O\textsubscript{2} $\rightarrow$ Fe\(^{3+}\) + OH\(^{\bullet}\) + OH\(^{-}\)) i Habera-Weissa, generując agresywny rodnik hydroksylowy zdolny do atakowania zasad azotowych DNA, aminokwasów białek i nienasyconych kwasów tłuszczowych błon komórkowych z szybkością stałą bliską granicy dyfuzji (10\(^{9}\)~M\(^{-1}\)s\(^{-1}\)). Flawanony, pełniąc rolę molekularnych chelatorów, wychwytują wolne jony metali z termodynamiczną przewagą nad endogennymi ligandami o niskim powinowactwie, termodynamicznie uniemożliwiając inicjację tych kaskad rodnikowych \cite{santos2020}. Co istotne, procesy chelatowania zmieniają właściwości farmakokinetyczne związku: kompleksy flawanonów z jonami cynku czy glinu wykazują zwiększoną lipofilność w stosunku do wolnych aglikonów, co ułatwia ich przechodzenie przez barierę krew-mózg i może stanowić farmakologicznie użyteczną strategię dostarczania cynku do ośrodkowego układu nerwowego \cite{stipcevic2006}. Powstałe metalokompleksy wykazują ponadto synergistycznie wzmocnioną aktywność antyoksydacyjną w stosunku do sumy aktywności liganda i jonu metalu, otwierając nowe możliwości projektowania terapeutyków łączących mechanizmy chelatacji i zmiatania wolnych rodników \cite{santos2020}.
+
+% ============================================================
+\section{Kompleksy cynku z ligandami flawonoidowymi: zaawansowana chemia, farmakokinetyka i profil bioaktywności}
+% ============================================================
+
+Zrozumienie interakcji między jonami metali a flawonoidami stanowi jeden z najbardziej perspektywicznych obszarów współczesnej chemii bionieorganicznej i farmakologii molekularnej. Flawonoidy, jako polifenolowe metabolity wtórne roślin, wykazują naturalną zdolność do tworzenia stabilnych kompleksów z kationami metali przejściowych. Wśród nich cynk (Zn\(^{2+}\)) zajmuje miejsce szczególne. Wynika to z jego całkowitej biokompatybilności, braku bezpośredniej aktywności redoksowej w warunkach fizjologicznych (konfiguracja d\(^{10}\)) oraz fundamentalnej roli w enzymatycznych systemach obronnych organizmu człowieka. Kompleksowanie naturalnych flawonoidów z jonami cynku nie tylko w sposób drastyczny modyfikuje ich właściwości fizykochemiczne -- takie jak rozpuszczalność w wodzie, lipofilowość czy stabilność termiczna -- ale przede wszystkim indukuje efekt synergistyczny. Synergia ta polega na tym, że aktywność biologiczna powstałego kompleksu znacząco przewyższa sumaryczną aktywność wolnego liganda organicznego oraz samej soli metalu. Projektowanie tego typu hybrydowych układów stanowi zatem nowatorskie podejście w poszukiwaniu nowych leków celowanych.
+
+% -----------------------------------------------------------
+\subsection{Chemia koordynacyjna i zdolność chelatowania jonów cynku przez polifenole}
+% -----------------------------------------------------------
+
+Zdolność flawonoidów do koordynowania jonów metali przejściowych, w tym Zn(II), wynika wprost z ich unikalnej budowy strukturalnej, opartej na szkielecie difenylopropanowym (C6-C3-C6), formującym układ 2-fenylochromanu lub 2-fenylobenzo-$\gamma$-pironu. Flawonoidy posiadają liczne grupy hydroksylowe (OH) oraz grupę karbonylową (C=O), które pełnią funkcję twardych i średnio twardych zasad Lewisa, wykazując wysokie powinowactwo do kationów metali \cite{wei2014, walencik2024}. Jak szczegółowo analizują Lapouge i współpracownicy na podstawie obliczeń kwantowo-chemicznych (TD-DFT) oraz badań spektroskopowych, proces chelatacji zachodzi poprzez specyficzne centra wiązania, których dostępność zależy od podklasy flawonoidu \cite{lapouge2006}.
+
+Wyróżnia się trzy główne motywy strukturalne (centra chelatujące) warunkujące tworzenie stabilnych kompleksów Zn-flawonoid. Układ 3-hydroksy-4-karbonylowy (w pierścieniu C) jest strukturą charakterystyczną dla flawonoli (np. kwercetyna, kaempferol, moryna). Uważa się go za termodynamicznie najbardziej stabilne i faworyzowane miejsce wiązania cynku. Koordynacja w tym miejscu prowadzi do powstania pięcioczłonowego pierścienia chelatowego. W widmach spektroskopowych UV-Vis proces ten objawia się silnym przesunięciem batochromowym Pasma I (odpowiedzialnego za przejścia elektronowe $\pi \rightarrow \pi^*$ w pierścieniu B), co świadczy o włączeniu pustych orbitali $d$ cynku w układ sprzężonych wiązań $\pi$ liganda \cite{golonko2024, walencik2024}. Układ 5-hydroksy-4-karbonylowy (pomiędzy pierścieniami A i C) stanowi główne miejsce koordynacji dla flawonów (np. chryzyna, apigenina) oraz flawanonów (np. naringenina, hesperetyna), które nie posiadają grupy hydroksylowej w pozycji C-3. W tym przypadku tworzy się sześcioczłonowy pierścień koordynacyjny. Badania w podczerwieni (FT-IR) dostarczają bezspornych dowodów na udział tego centrum: po utworzeniu kompleksu z Zn(II) obserwuje się zanik lub znaczne przesunięcie pasma drgań rozciągających wiązania $\nu$(C=O) (zwykle w okolicach 1650 cm$^{-1}$) w stronę niższych częstotliwości, a także modyfikację pasm pochodzących od grupy 5-OH, co potwierdza deprotonację i wiązanie metalu \cite{woznicka2025, bamigboye2020}. Trzecie centrum chelatujące to układ orto-dihydroksylowy (grupa katecholowa w pierścieniu B), obecny w związkach takich jak rutyna, kwercetyna czy izo-orientyna. Choć cynk wykazuje nieco niższe powinowactwo do tego miejsca w porównaniu z jonami żelaza(III) czy miedzi(II), w odpowiednich warunkach (np. podwyższone pH) może formować stabilne pięcioczłonowe pierścienie w obrębie pierścienia B. Chelatacja w tym miejscu ma fundamentalne znaczenie dla potęgowania właściwości antyoksydacyjnych liganda \cite{wang2021, lungu2023}.
+
+Analizy strukturalne dowodzą, że kompleksy te przyjmują najczęściej stechiometrię 1:1, 1:2 lub rzadziej 2:1 i 3:2 (Zn:ligand). Przykładowo Souza i De Giovani \cite{souza2005} wykazali, że rutyna tworzy skomplikowane sieci polimeryczne z cynkiem o stechiometrii 3:2, w których atomy metalu uzupełniają swoją sferę koordynacyjną (najczęściej do geometrii tetraedrycznej lub oktaedrycznej) cząsteczkami wody lub rozpuszczalnika. Utworzenie takiej klatki koordynacyjnej usztywnia strukturę przestrzenną flawonoidu, co ma bezpośrednie przełożenie na jego interakcje z receptorami błonowymi.
+
+% -----------------------------------------------------------
+\subsection{Kompleksowa analiza farmakokinetyczna w systemie LADMET}
+% -----------------------------------------------------------
+
+Wdrożenie systemów metalo-organicznych do medycyny wymaga dokładnego prześledzenia ich losów w organizmie ludzkim. Profil LADMET (ang. \textit{Liberation, Absorption, Distribution, Metabolism, Elimination, Toxicity}) dla kompleksów cynku z flawonoidami znacząco odbiega od parametrów wolnych związków, wykazując szereg korzyści farmakokinetycznych.
+
+\textbf{Liberacja (uwalnianie).} Uwalnianie aktywnego liganda oraz jonu z formy kompleksowej jest ściśle uzależnione od pH środowiska układu pokarmowego. Większość wolnych flawonoidów w kwaśnym środowisku żołądka ulega szybkiej degradacji lub niepożądanym reakcjom izomeryzacji. Kompleksowanie cynkiem stabilizuje cząsteczkę. W pH soku żołądkowego (1,5--2,0) kompleksy pozostają protonowane i relatywnie stabilne, chroniąc ligand. Dopiero w środowisku zasadowym jelita cienkiego (pH 7,0--8,0) następuje stopniowa dysocjacja na jony i aktywny ligand, co pozwala na kontrolowane, przedłużone uwalnianie substancji biologicznie czynnych \cite{maares2020}.
+
+\textbf{Absorpcja (wchłanianie).} Absorpcja jest ,,wąskim gardłem'' dla większości polifenoli, charakteryzujących się słabą rozpuszczalnością w wodzie i niską przepuszczalnością (IV klasa BCS). Kompleksowanie modyfikuje współczynnik podziału (log~P). Badania Wanga i in. \cite{wang2021} nad kompleksem izo-orientyny z cynkiem za pomocą testów kąta zwilżania wykazały drastyczną poprawę hydrofilowości przy zachowaniu zdolności do penetracji barier lipidowych. Proces wchłaniania zachodzi głównie w enterocytach dwunastnicy i jelita czczego, odbywając się na dwóch płaszczyznach: poprzez dyfuzję bierną całego kompleksu oraz, po częściowej dysocjacji, za pośrednictwem dedykowanych transporterów błonowych. Cynk jest aktywnie wchłaniany przez apikalne białko transportowe ZIP4 (\textit{SLC39A4}), co paradoksalnie może pociągać za sobą uwolniony w świetle jelita ligand, zwiększając jego lokalne stężenie w mikrokosmkach \cite{stiles2024, hara2017}.
+
+\textbf{Dystrybucja.} Transport we krwi determinuje docelowe działanie kompleksu. Po wniknięciu do krążenia wrotnego około 70--80\% cynku jest chwytane przez albuminę surowiczą, a 20--30\% przez \(\alpha_2\)-makroglobulinę \cite{stiles2024}. Wolne flawonoidy często wiążą się z białkami osocza zbyt mocno, co obniża ich wolną (aktywną) frakcję. Struktura przestrzenna kompleksu metalicznego zapobiega nadmiernemu ,,utknięciu'' na albuminach, ułatwiając uwalnianie do tkanek. Dzięki obecności transportera ZnT1, cynk z kompleksem dystrybuowany jest przede wszystkim do mięśni szkieletowych, kości i wątroby, a wysoka lipofilowość pewnych form (np. kompleksów flawanonów) ułatwia im przekraczanie bariery krew-mózg (BBB), co jest istotne w neuroprotekcji \cite{najmanova2019, williamson2018}.
+
+\textbf{Metabolizm (biotransformacja).} Flawonoidy ulegają w hepatocytach intensywnemu metabolizmowi I fazy (oksydacja przez cytochrom P450) oraz II fazy (sprzęganie -- glukuronidacja przez enzymy UGT i siarczanowanie przez SULT) \cite{yang2022}. Związanie jonu cynku poprzez grupy hydroksylowe (w szczególności w pozycjach C3 i C5) sterycznie i elektrostatycznie ,,maskuje'' te wrażliwe miejsca przed atakiem enzymów sprzęgających. Zjawisko to, nazywane efektem ochronnym chelatacji, wielokrotnie wydłuża czas półtrwania (t\(_{1/2}\)) flawonoidu w surowicy i zapobiega jego szybkiej inaktywacji \cite{williamson2018}.
+
+\textbf{Eliminacja (wydalanie).} Cynk eliminowany jest głównie drogą wewnątrzjelitową (sekrecja endogenna do światła jelita, m.in. przez transporter ZnT5B), z kałem. Natomiast polarne metabolity flawonoidów (jeśli ulegną rozkładowi) wydalane są drogą nerkową. Kompleksy o wysokiej masie cząsteczkowej omijają szybką filtrację kłębuszkową, ulegając reabsorpcji w kanalikach nerkowych, co przedłuża ich cyrkulację systemową \cite{stiles2024, najmanova2019}.
+
+\textbf{Toksyczność.} Kompleksy te zalicza się do wysoce bezpiecznych farmakoforów. Wang i in. \cite{wang2021} wykazali, że izo-orientyna w połączeniu z cynkiem charakteryzuje się obniżonym wskaźnikiem hemolizy ludzkich erytrocytów w stosunku do samego liganda. Jedynym czynnikiem ryzyka pozostaje potencjalne hamowanie wchłaniania miedzi przez wysokie dawki cynku w długotrwałej terapii (mechanizm oparty na indukcji metalotionein w enterocytach), co może prowadzić do niedokrwistości wtórnej; z tego względu proporcje jonów muszą być precyzyjnie dobrane.
+
+% -----------------------------------------------------------
+\subsection{Rozszerzony profil aktywności biologicznych i efekty synergistyczne}
+% -----------------------------------------------------------
+
+Synergia wynikająca z połączenia cynku i struktur flawonoidowych jest obserwowana w wielu odmiennych szlakach fizjologicznych i patologicznych.
+
+\subsubsection{Wielokierunkowa aktywność przeciwnowotworowa}
+
+Chemioprewencja i wspomaganie terapii onkologicznej za pomocą kompleksów Zn-flawonoid stanowią obiecującą alternatywę dla wysoce toksycznych cytostatyków. Tu i in. \cite{tu2016} w badaniach kompleksu kaempferolu z cynkiem na liniach raka okrężnicy i raka piersi (MCF-7) wykazali, że hybryda ta znacznie silniej niż wolny ligand indukuje apoptozę wewnętrzną (mitochondrialną). Mechanizm ten opiera się na obniżeniu ekspresji białka antyapoptotycznego Bcl-2, przy równoczesnym wzroście proapoptotycznego białka Bax. Prowadzi to do pękania błon mitochondrialnych, wyrzutu cytochromu~\textit{c} do cytozolu i aktywacji wykonawczych kaspaz (-9, -8, a ostatecznie kaspazy-3) \cite{tu2016, golonko2024}.
+
+Chasapis i in. \cite{chasapis2020} udowadniają, że cynk jest konieczny jako metalochaperon dla supresorowego białka p53. Dostarczenie cynku za pomocą lipofilowego nośnika flawonoidowego do wnętrza komórki nowotworowej przywraca zmutowanemu białku p53 jego właściwą konformację (palec cynkowy), co skutkuje zatrzymaniem niekontrolowanego cyklu komórkowego w fazie G2/M \cite{chasapis2020}. Hikisz i in. \cite{hikisz2024} wskazują ponadto, że kompleksy pochodnych flawanonu modulują maszynerię epigenetyczną, wpływając na metylację wysp CpG w promotorach genów supresorowych. Frattaruolo i in. \cite{frattaruolo2024} opisali również zjawisko ,,głodzenia'' nowotworu -- kompleksy te potrafią zaburzać bioenergetykę komórek rakowych (hamowanie glikolizy oraz fosforylacji oksydacyjnej), odcinając im dopływ energii w postaci ATP \cite{kopustinskiene2020}.
+
+\subsubsection{Aktywność proliferacyjna fibroblastów i inżynieria regeneracji tkankowej}
+
+Tkanka łączna, ze względu na intensywny metabolizm kolagenu, jest wysoce zależna od cynku, który reguluje polimeryzację wimentyny (Cys328) oraz stanowi kofaktor dla polimeraz RNA i DNA niezbędnych do podziałów komórkowych. Stipcevic i in. \cite{stipcevic2006} wykazali, że flawonoidy w formie metalokompleksów (szczególnie rutyna, chryzyna i moryna) wywierają potężny wpływ na ludzkie fibroblasty skórne. W odróżnieniu od wolnej kwercetyny, która może wykazywać pewną cytotoksyczność w wyższych dawkach, kompleksy z cynkiem znacząco stymulują ekspresję i sekrecję kolagenu typu I i III, co zostało ilościowo potwierdzone testem Sirius Red. Ponadto Namdar i in. \cite{namdar2025} w badaniach na zwierzęcych modelach chirurgicznych udowodnili, że podaż flawanonu (hesperydyny) wzbogaconego o jony metali drastycznie przyspiesza proces gojenia. Działanie to wynika ze skrócenia fazy zapalnej i przyspieszenia fazy proliferacyjnej, podczas której fibroblasty wędrują do łożyska rany. Cynk moduluje równowagę między metaloproteinazami macierzy (MMPs) a ich tkankowymi inhibitorami (TIMPs), zapobiegając zarazem przewlekłemu owrzodzeniu, jak i powstawaniu patologicznych blizn i keloidów \cite{wessels2012}.
+
+\subsubsection{Regulacja krzepnięcia, hamowanie agregacji i ochrona śródbłonka naczyniowego}
+
+W kardiologii molekularnej flawanony, takie jak naringenina, zyskują uznanie jako naturalne inhibitory patologicznej hemostazy. Huang i in. \cite{huang2021} oraz Tamer i in. \cite{tamer2022} definiują mechanizm, w którym kompleksy flawonoidowe z cynkiem zapobiegają aktywacji płytek krwi wywoływanej przez endogenne agonisty (ADP, kolagen, trombina). Na poziomie wewnątrzkomórkowym kompleksy te hamują szlak fosfoinozytydo-3-kinazy (PI3K) oraz kinazy Akt, co blokuje kaskadę prowadzącą do reorganizacji cytoszkieletu płytki i uwolnienia zawartości ziaren alfa (w tym czynnika von Willebranda i tromboksanu A\textsubscript{2}).
+
+Dodatkowo jony cynku dostarczane przez kompleks flawonoidowy do komórek śródbłonka odgrywają rolę strukturalną w stabilizacji dimeru śródbłonkowej syntazy tlenku azotu (eNOS). Tylko sprzężona eNOS potrafi syntetyzować tlenek azotu (NO) z L-argininy. W stanie stresu oksydacyjnego bez odpowiedniej podaży cynku eNOS ulega rozprzęgnięciu, produkując wolne rodniki. Prawidłowo działająca syntaza uwalnia NO, który jest najsilniejszym naturalnym czynnikiem wazodylatacyjnym i antyagregacyjnym, chroniąc tym samym przed zakrzepicą tętniczą i zawałami serca \cite{costa2023, yang2022}.
+
+\subsubsection{Działanie przeciwdrobnoustrojowe, antywirusowe i hamowanie biofilmu}
+
+Oporność bakterii na klasyczne antybiotyki wymusiła poszukiwanie związków na bazie fitochemikaliów. Dyba i in. \cite{dyba2025} szczegółowo zbadali interakcje kompleksu Zn(II)-3-hydroksyflawon z modelowymi błonami bakteryjnymi metodą monowarstw Langmuira. Wyniki potwierdziły, że dzięki wyższej lipofilowości kompleks cynkowy z niezwykłą łatwością penetruje błonę zewnętrzną bakterii Gram-ujemnych (\textit{E. coli}) oraz ścianę komórkową bakterii Gram-dodatnich (\textit{S. aureus}). Wbudowanie się kompleksu w warstwę lipidową zaburza potencjał przezbłonowy i powoduje śmiertelny dla bakterii wyciek cytoplazmy \cite{bamigboye2020}. Z kolei Woźnicka i in. \cite{woznicka2025} wykazali, że cynkowe kompleksy chryzyny mają potężny potencjał anty-biofilmowy. Kompleks Zn-chryzyna skutecznie zaburza system quorum sensing, uniemożliwiając adhezję drobnoustrojów do tkanek czy cewników medycznych \cite{wang2021}.
+
+\subsubsection{Wyspecjalizowana aktywność antyoksydacyjna i tarcza redoks}
+
+Paradoksalnie, choć cynk nie jest metalem ulegającym utlenianiu ani redukcji w organizmie, jego dodatek do cząsteczki flawonoidu wielokrotnie podnosi jej zdolności do deaktywacji reaktywnych form tlenu (ROS). Birsa i Sarbu \cite{birsa2024a, birsa2024b} wykazali, że obecność atomów cynku, a w szczególności halogenów w pozycji C-8, drastycznie zmniejsza energię dysocjacji wiązań O-H w układzie. Działanie to zachodzi według dwóch głównych mechanizmów fizykochemicznych: przeniesienia atomu wodoru (HAT) oraz pojedynczego transferu elektronu (SET). Co ważniejsze, cynk będący silnym kationem zajmuje ,,puste'' miejsca koordynacyjne w flawonoidach, zapobiegając w ten sposób wiązaniu wolnych jonów żelaza i miedzi. Blokuje to bezpośrednio katalityczną reakcję Fentona i Habera-Weissa -- główne drogi powstawania najbardziej dewastujących rodników hydroksylowych ($^\bullet$OH) w tkankach \cite{santos2020, maret2019}.
+
+\subsubsection{Immunomodulacja i celowane działanie przeciwzapalne}
+
+Ruiz-Iglesias i in. \cite{ruiz2020} wykazali, że hesperydyna suplementowana z cynkiem skutecznie zapobiega immunosupresji wywoływanej przez wyczerpujący wysiłek fizyczny. Reguluje ona dystrybucję subpopulacji limfocytów T w śledzionie i węzłach chłonnych oraz hamuje powstawanie immunosupresyjnego białka TGF-$\beta$. Na poziomie molekularnym przeciwzapalne mechanizmy kompleksów flawonoid-Zn opierają się na blokowaniu kaskady kwasu arachidonowego. Kłósek i in. \cite{klosek2023} oraz Venkatachalam i in. \cite{venkatachalam2022} na podstawie badań metylowych pochodnych flawanonów wykazali, że substancje te inhibują kluczowe enzymy zapalne: cyklooksygenazy (COX-1 i COX-2) oraz lipooksygenazy (LOX). Zahamowanie tych enzymów ogranicza produkcję prozapalnych prostaglandyn (PGE2) i leukotrienów. Dodatkowo cynk stymuluje wydzielanie białka A20, które deubikwitynuje cząsteczki szlaku NF-$\kappa$B, co wygasza sygnał prozapalny i ogranicza ekspresję cytokin -- interleukiny 1-beta (IL-1$\beta$), IL-6 oraz czynnika martwicy nowotworu (TNF-$\alpha$) przez makrofagi, czyniąc te kompleksy bezpieczną alternatywą dla niesteroidowych leków przeciwzapalnych (NLPZ) w przewlekłych reumatopatiach.
+
+% ============================================================
+% BIBLIOGRAFIA UJEDNOLICONA
+% ============================================================
+\newpage
+\begin{thebibliography}{99}
+
+% --- Cynk ---
+\bibitem{bafaro2017}
+Bafaro, E., Bhatt, D., i in. (2017). The emerging role of zinc transporters in cellular homeostasis and cancer. \textit{Signal Transduction and Targeted Therapy}, 2, e17029.
+
+\bibitem{chasapis2020}
+Chasapis, C.~T., Loutsidou, A.~C., Spiliopoulou, C.~A., Stefanidou, M.~E. (2020). Recent aspects of the effects of zinc on human health. \textit{Archives of Toxicology}, 94, 1443--1460.
+
+\bibitem{chen2024}
+Chen, B., Yu, P., i in. (2024). Cellular zinc metabolism and zinc signaling: from biological functions to diseases and therapeutic targets. \textit{Signal Transduction and Targeted Therapy}, 9, 6.
+
+\bibitem{costa2023}
+Costa, M.~I., Sarmento-Ribeiro, A.~B., Gonçalves, A.~C. (2023). Zinc: From Biological Functions to Therapeutic Potential. \textit{International Journal of Molecular Sciences}, 24, 4822.
+
+\bibitem{hansson1996}
+Hansson, A. (1996). Extracellular Zinc Ions Induces Mitogen-Activated Protein Kinase Activity in Swiss 3T3 Fibroblasts. \textit{Archives of Biochemistry and Biophysics}, 328(2), 233--238.
+
+\bibitem{hara2017}
+Hara, T., Takeda, T.-a., Takagishi, T., Fukue, K., Kambe, T., Fukada, T. (2017). Physiological roles of zinc transporters: molecular and genetic importance in zinc homeostasis. \textit{Journal of Physiological Sciences}, 67(2), 283--301.
+
+\bibitem{hernandezcamacho2020}
+Hernández-Camacho, J.~D., Vicente-García, C., Parsons, D.~S., Navas-Enamorado, I. (2020). Zinc at the crossroads of exercise and proteostasis. \textit{Redox Biology}, 35, 101529.
+
+\bibitem{hojyo2016}
+Hojyo, S., Fukada, T. (2016). Roles of Zinc Signaling in the Immune System. \textit{Journal of Immunology Research}, 2016, 6762343.
+
+\bibitem{kambe2015}
+Kambe, T., Tsuji, T., Hashimoto, A., Itsumura, N. (2015). The Physiological, Biochemical, and Molecular Roles of Zinc Transporters in Zinc Homeostasis and Metabolism. \textit{Physiological Reviews}, 95, 749--784.
+
+\bibitem{kimlee2021}
+Kim, B., Lee, W.-W. (2021). Regulatory Role of Zinc in Immune Cell Signaling. \textit{Molecules and Cells}, 44(5), 335--341.
+
+\bibitem{levaot2018}
+Levaot, N., Hershfinkel, M. (2018). How Cellular Zn\(^{2+}\) Signaling Drives Physiological Functions. \textit{Cell Calcium}, 75, 53--63.
+
+\bibitem{maares2020}
+Maares, M., Haase, H. (2020). A Guide to Human Zinc Absorption: General Overview and Recent Advances of In Vitro Intestinal Models. \textit{Nutrients}, 12(3), 762.
+
+\bibitem{maret2019}
+Maret, W. (2019). The redox biology of redox-inert zinc ions. \textit{Free Radical Biology and Medicine}, 134, 311--326.
+
+\bibitem{ni2022}
+Ni, C., Fang, Q.-Q., i in. (2022). ZIP1\(^+\) fibroblasts protect lung cancer against chemotherapy via connexin-43 mediated intercellular Zn\(^{2+}\) transfer. \textit{Nature Communications}, 13, 5919.
+
+\bibitem{perezsala2015}
+Pérez-Sala, D., Oeste, C.~L., i in. (2015). Vimentin filament organization and stress sensing depend on its single cysteine residue and zinc binding. \textit{Nature Communications}, 6, 7287.
+
+\bibitem{stiles2024}
+Stiles, L.~I., Ferrao, K., Mehta, K.~J. (2024). Role of zinc in health and disease. \textit{Clinical and Experimental Medicine}, 24(1), 38.
+
+\bibitem{tamura2021}
+Tamura, Y. (2021). The Role of Zinc Homeostasis in the Prevention of Diabetes Mellitus and Cardiovascular Diseases. \textit{Journal of Atherosclerosis and Thrombosis}, 28, 1109--1122.
+
+\bibitem{wessels2017}
+Wessels, I., Maywald, M., Rink, L. (2017). Zinc as a Gatekeeper of Immune Function. \textit{Nutrients}, 9(12), 1286.
+
+% --- Flawanony ---
+\bibitem{birsa2024a}
+Birsa, M.~L., Sarbu, L.~G. (2024). Novel Dithiocarbamic Flavanones with Antioxidant Properties -- A Structure-Activity Relationship Study. \textit{International Journal of Molecular Sciences}, 25, 13698.
+
+\bibitem{birsa2024b}
+Birsa, M.~L., Sarbu, L.~G. (2024). A Structure-Activity Relationship Study on the Antioxidant Properties of Dithiocarbamic Flavanones. \textit{Antioxidants}, 13, 963.
+
+\bibitem{cabrera2007}
+Cabrera, M., Simoens, M., i in. (2007). Synthetic chalcones, flavanones, and flavones as antitumoral agents: Biological evaluation and structure-activity relationships. \textit{Bioorganic \& Medicinal Chemistry}, 15, 3356--3367.
+
+\bibitem{camps2017}
+Camps-Bossacoma, M., Franch, A., Pérez-Cano, F.~J., Castell, M. (2017). Influence of Hesperidin on the Systemic and Intestinal Rat Immune Response. \textit{Nutrients}, 9, 1205.
+
+\bibitem{frattaruolo2024}
+Frattaruolo, L., Lauria, G., i in. (2024). Exploiting \textit{Glycyrrhiza glabra} L. (Licorice) Flavanones: Licoflavanone's Impact on Breast Cancer Cell Bioenergetics. \textit{International Journal of Molecular Sciences}, 25, 7907.
+
+\bibitem{hikisz2024}
+Hikisz, P., Wawrzyniak, P., i in. (2024). Evaluation of In Vitro Biological Activity of Flavanone/Chromanone Derivatives: Molecular Analysis of Anticancer Mechanisms in Colorectal Cancer. \textit{International Journal of Molecular Sciences}, 25, 12985.
+
+\bibitem{huang2021}
+Huang, M., Deng, M., i in. (2021). Naringenin Inhibits Platelet Activation and Arterial Thrombosis Through Inhibition of Phosphoinositide 3-Kinase and Cyclic Nucleotide Signaling. \textit{Frontiers in Pharmacology}, 12, 722257.
+
+\bibitem{klosek2023}
+Kłósek, M., Krawczyk-Łebek, A., i in. (2023). In Vitro Anti-Inflammatory Activity of Methyl Derivatives of Flavanone. \textit{Molecules}, 28, 7837.
+
+\bibitem{kopustinskiene2020}
+Kopustinskiene, D.~M., Jakstas, V., Savickas, A., Bernatoniene, J. (2020). Flavonoids as Anticancer Agents. \textit{Nutrients}, 12, 457.
+
+\bibitem{najmanova2019}
+Najmanová, I., Vopršalová, M., Saso, L., Mladěnka, P. (2019). The pharmacokinetics of flavanones. \textit{Critical Reviews in Food Science and Nutrition}, 60(22), 3825--3843.
+
+\bibitem{namdar2025}
+Namdar, P., Shiva, A., i in. (2025). The Effects of Hesperidin on the Healing Process of Cleft Lip Surgical Wounds in Rats: A Histological Evaluation and Therapeutic Analysis. \textit{Iranian Journal of Otorhinolaryngology}, 37(6).
+
+\bibitem{ruiz2020}
+Ruiz-Iglesias, P., Estruel-Amades, S., i in. (2020). Influence of Hesperidin on Systemic Immunity of Rats Following an Intensive Training and Exhausting Exercise. \textit{Nutrients}, 12, 1791.
+
+\bibitem{santos2020}
+Santos, C.~M.~M., Silva, A.~M.~S. (2020). The Antioxidant Activity of Prenylflavonoids. \textit{Molecules}, 25, 696.
+
+\bibitem{stipcevic2006}
+Stipcevic, T., Piljac, J., Vanden~Berghe, D. (2006). Effect of Different Flavonoids on Collagen Synthesis in Human Fibroblasts. \textit{Plant Foods for Human Nutrition}, 61, 29--34.
+
+\bibitem{tamer2022}
+Tamer, F., Tullemans, B.~M.~E., i in. (2022). Nutrition Phytochemicals Affecting Platelet Signaling and Responsiveness: Implications for Thrombosis and Hemostasis. \textit{Thrombosis and Haemostasis}, 122, 879--894.
+
+\bibitem{wessels2012}
+Wessels, Q., Pretorius, E., Smith, C.~M., Nel, H. (2012). The potential of a niacinamide dominated cosmeceutical formulation on fibroblast activity and wound healing in vitro. \textit{International Wound Journal}, 10(5), 560--564.
+
+\bibitem{williamson2018}
+Williamson, G., Kay, C.~D., Crozier, A. (2018). The Bioavailability, Transport, and Bioactivity of Dietary Flavonoids: A Review from a Historical Perspective. \textit{Comprehensive Reviews in Food Science and Food Safety}, 17, 1054--1112.
+
+\bibitem{yang2022}
+Yang, Y., Trevethan, M., Wang, S., Zhao, L. (2022). Beneficial effects of citrus flavanones naringin and naringenin and their food sources on lipid metabolism: An update on bioavailability, pharmacokinetics, and mechanisms. \textit{Journal of Nutritional Biochemistry}, 104, 108967.
+
+% --- Kompleksy Zn-flawonoid ---
+\bibitem{bamigboye2020}
+Bamigboye, O.~M., i in. (2020). Synthesis, Characterization, and Antimicrobial Potentials of Flavonoid-Metal Complexes. \textit{Iraqi Journal of Science}, 61, 2440--2447.
+
+\bibitem{dyba2025}
+Dyba, B., i in. (2025). The effects of 3-hydroxyflavone complexes on bacterial cell membranes. \textit{Scientific Reports}, 15, 20743.
+
+\bibitem{golonko2024}
+Golonko, A., i in. (2024). Investigating the Interaction between Kaempferol and Zinc Ions. \textit{Materials}, 17, 2526.
+
+\bibitem{lapouge2006}
+Lapouge, C., i in. (2006). Spectroscopic and Theoretical Studies of the Zn(II) Chelation with Hydroxyflavones. \textit{Journal of Physical Chemistry A}, 110, 12494--12500.
+
+\bibitem{lungu2023}
+Lungu, I.~I., i in. (2023). Catechin-Zinc-Complex: Synthesis, Characterization and Biological Activity Assessment. \textit{Farmacia}, 71, 755--763.
+
+\bibitem{souza2005}
+Souza, R.~F.~V., De Giovani, W.~F. (2005). Synthesis, spectral and electrochemical properties of Al(III) and Zn(II) complexes with flavonoids. \textit{Spectrochimica Acta A}, 61, 1985--1990.
+
+\bibitem{tu2016}
+Tu, L.-Y., i in. (2016). Synthesis, characterization and anticancer activity of kaempferol-zinc(II) complex. \textit{Bioorganic \& Medicinal Chemistry Letters}, 26, 23734.
+
+\bibitem{venkatachalam2022}
+Venkatachalam, H., i in. (2022). Evaluation of Anti-inflammatory Potentials of Novel Flavonols and Their Metal Complexes. \textit{Engineering Science}, 18, 217--223.
+
+\bibitem{walencik2024}
+Walencik, P.~K., i in. (2024). Metal-Flavonoid Interactions: From Simple Complexes to Advanced Systems. \textit{Molecules}, 29, 2573.
+
+\bibitem{wang2021}
+Wang, X., i in. (2021). Synthesis, Structure Characterization, and Antibacterial Activity Study of Iso-orientin-Zinc Complex. \textit{Journal of Agricultural and Food Chemistry}, 69, 3952--3964.
+
+\bibitem{wei2014}
+Wei, Y., Guo, M. (2014). Zinc-Binding Sites on Selected Flavonoids. \textit{Biological Trace Element Research}, 161, 223--230.
+
+\bibitem{woznicka2025}
+Woźnicka, E., i in. (2025). Mn(II), Co(II), and Zn(II) Complexes with Chrysin: Antibacterial and Anti-Biofilm Insights. \textit{Processes}, 13, 2468.
+
+\end{thebibliography}
+
+\end{document} 
